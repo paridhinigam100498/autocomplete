@@ -1,0 +1,21 @@
+.App {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: center;
+}
+.input-container {
+  width: 300px;
+  padding: 10px;
+}
+.result-conatainer {
+  width: 300px;
+  border: 1px solid black;
+  margin: auto;
+  height: 300px;
+  overflow-y: scroll;
+  text-align: left;
+  padding: 5px;
+}
+.result {
+  padding: 5px;
+  display: block;
+}
